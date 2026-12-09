@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the main purpose of the Equal Employment Opportunity Policy?",
+    "expected_answer": "The policy ensures fair hiring and treatment of all people. It promotes fair and consistent decisions based on merit, skills and business needs.",
+    "source_file": "002_equal-employment-opportunity.pdf"
+  },
+  {
+    "question": "Which types of discrimination are prohibited under the Equal Employment Opportunity Policy?",
+    "expected_answer": "Discrimination based on gender, religion, caste, age, disability or origin is prohibited.",
+    "source_file": "002_equal-employment-opportunity.pdf"
+  },
+  {
+    "question": "What steps should be followed when an Equal Employment Opportunity matter is reported?",
+    "expected_answer": "The matter must be logged in PeopleHub HRMS on the same business day with supporting documents. The reporting manager must acknowledge it within 2 business days. HR verifies the facts, and the Competent Authority approves, rejects or escalates the matter with written reasons. The outcome is communicated within 15 business days.",
+    "source_file": "002_equal-employment-opportunity.pdf"
+  },
+  {
+    "question": "What is the purpose of the Anti-Harassment and POSH Policy?",
+    "expected_answer": "The policy prevents and addresses workplace harassment, including sexual harassment. It establishes responsibilities and procedures for reporting and handling complaints.",
+    "source_file": "003_anti-harassment-and-posh.pdf"
+  },
+  {
+    "question": "Within how many months must harassment complaints be submitted to the Internal Committee?",
+    "expected_answer": "All complaints must go to the Internal Committee within 3 months of the incident.",
+    "source_file": "003_anti-harassment-and-posh.pdf"
+  },
+  {
+    "question": "How long should inquiries take, and what happens if someone retaliates against a complainant?",
+    "expected_answer": "Inquiries must be confidential and completed within 90 days. Retaliation against complainants is considered a disciplinary offence.",
+    "source_file": "003_anti-harassment-and-posh.pdf"
+  },
+  {
+    "question": "What is the main purpose of the Recruitment and Selection Policy?",
+    "expected_answer": "The policy defines a consistent hiring process and establishes clear requirements and responsibilities for recruitment and selection.",
+    "source_file": "004_recruitment-and-selection.pdf"
+  },
+  {
+    "question": "What are the three major requirements that must be followed during recruitment?",
+    "expected_answer": "Every role must have an approved job description and requisition. Interview panels must use structured, scored criteria. Job offers must be issued only after background checks are cleared.",
+    "source_file": "004_recruitment-and-selection.pdf"
+  },
+  {
+    "question": "Can a company issue a job offer before completing background verification?",
+    "expected_answer": "No. According to the Recruitment and Selection Policy, offers can be issued only after background checks are cleared.",
+    "source_file": "004_recruitment-and-selection.pdf"
+  },
+  {
+    "question": "What is the main purpose of the Employee Onboarding Policy?",
+    "expected_answer": "The policy helps new hires become productive quickly by defining onboarding requirements, responsibilities, timelines and procedures.",
+    "source_file": "005_employee-onboarding.pdf"
+  },
+  {
+    "question": "How long should a new employee be assigned a buddy, and when must mandatory compliance training be completed?",
+    "expected_answer": "Each new hire must be assigned a buddy for 90 days. Mandatory compliance training must be completed within 30 days.",
+    "source_file": "005_employee-onboarding.pdf"
+  },
+  {
+    "question": "What is the company's refund policy for products purchased by employees?",
+    "expected_answer": "This information is not available in the uploaded HR policy documents. The assistant should clearly state that the information cannot be found in the provided documents.",
+    "source_file": "005_employee-onboarding.pdf"
+  }
+]

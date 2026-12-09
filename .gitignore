@@ -1,0 +1,14 @@
+# Environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# VS Code local history
+.history/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
