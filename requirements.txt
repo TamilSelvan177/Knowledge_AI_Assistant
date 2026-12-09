@@ -8,7 +8,7 @@ sentence-transformers
 pypdf
 pymupdf
 python-docx
-fastapi
+fastapi[standard]
 uvicorn
 streamlit
 
